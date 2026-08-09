@@ -1,85 +1,155 @@
-# 💫 About Me:
-👋 Hi there! I'm **MD ABDUL HALIM KHAN**, a passionate **Full Stack Developer** who loves building scalable web applications, solving complex problems, and creating elegant digital experiences.  
-💻 I work with both frontend and backend technologies — from crafting responsive UIs to architecting robust server-side logic.  
+# Hi, I'm MD ABDUL HALIM KHAN 👋
 
-🚀 Always exploring new tools, frameworks, and technologies to stay ahead in the ever-evolving tech world.
+### Software Engineer in Progress | Backend & Full-Stack Development | TypeScript, Node.js, PostgreSQL | Building AI-Powered Applications
 
----
+I'm a Computer Science & Engineering student focused on Software Engineering, with a strong foundation in backend and full-stack development.
 
-## 🧠 Tech Stack:
+I enjoy turning real-world problems into practical software solutions. My current focus is building reliable APIs, database-driven applications, authentication and authorization systems, and maintainable full-stack applications.
 
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7E017?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
+I'm currently working primarily with **TypeScript, Node.js, Express, PostgreSQL, Prisma, React, and Next.js**, while strengthening my knowledge of software architecture, system design, testing, security, Docker, and cloud technologies.
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-02569B?style=for-the-badge&logo=rest&logoColor=white)
-
-### 🧰 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F1502F?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Render](https://img.shields.io/badge/Render-00979D?style=for-the-badge&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+Alongside software engineering, I'm exploring **AI-powered application development** and learning how LLMs, intelligent workflows, RAG, and tool calling can be integrated into real-world products.
 
 ---
 
-## 💼 What I Do:
-- 🧩 Build full-stack web applications using **MERN (MongoDB, Express, React, Node.js)**
-- 🪄 Create pixel-perfect, responsive UI designs with **Tailwind CSS** and **Next.js**
-- ⚙️ Design scalable backend APIs and integrate third-party services
-- 🧠 Implement authentication, role-based access, and secure REST APIs
-- 🚀 Deploy and manage apps on **Vercel**, **Render**, and **Netlify**
+## 🛠️ Tech Stack
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square\&logo=prisma\&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
+
+### Currently Exploring
+
+* System Design & Software Architecture
+* Docker & CI/CD
+* Cloud Engineering
+* Redis & Background Jobs
+* LLM Application Development
+* RAG & Vector Search
+* AI Agents & Tool Calling
 
 ---
-<!--
-## 📈 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nahinkkhan&show_icons=true&theme=tokyonight)
-![](https://github-readme-streak-stats.herokuapp.com/?user=nahinkkhan&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nahinkkhan&layout=compact&theme=tokyonight)
--->
+
+## 🚀 Featured Projects
+
+### 🏠 RentNest — Rental Marketplace API
+
+A backend-focused rental marketplace designed around real-world property management and rental workflows.
+
+**Focus:** TypeScript · Node.js · Express · PostgreSQL · Prisma
+
+**Key areas:**
+
+* Authentication & role-based authorization
+* Property management
+* Search, filtering & pagination
+* Rental request workflows
+* Reviews & user management
+* Payment integration
+* API validation & centralized error handling
 
 ---
 
-## 🧩 Featured Projects:
-| Project | Tech Stack | Description |
-|----------|-------------|-------------|
-| 🏡 **Home Rental System** | MERN, Tailwind | A modern platform to list and rent properties with authentication and booking system. |
-| 💬 **ChatSphere** | React, Socket.io, Node.js | Real-time chat app with live notifications and secure messaging. |
-| 📊 **TaskFlow** | Next.js, MongoDB | Productivity dashboard to manage tasks, deadlines, and priorities. |
+### 🛒 NEXBUY — Full-Stack E-Commerce Platform
+
+A full-stack e-commerce application designed with separate customer, seller, and administrative workflows.
+
+**Focus:** Next.js · React · Node.js · MongoDB · Stripe · Cloudinary
+
+**Key areas:**
+
+* Product & category management
+* Authentication & authorization
+* Dynamic product attributes
+* Image uploads
+* Seller & customer workflows
+* Stripe payment integration
+* Admin dashboard
 
 ---
 
-## 🌍 Connect with Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+### 🤖 AI-Powered Applications
+
+I'm building and exploring applications that combine traditional software engineering with modern AI capabilities.
+
+**Exploring:** TypeScript · Next.js · PostgreSQL · LLM APIs · RAG · Tool Calling · AI Workflows
+
+My goal is to build AI features that solve real product problems rather than simply creating generic chatbots.
 
 ---
 
-⭐️ *“Code is like humor. When you have to explain it, it’s bad.” – Cory House*
+## 📚 What I'm Currently Learning
 
-<!--
-**Nahinkh/Nahinkh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+Data Structures & Algorithms
+        ↓
+Backend Engineering
+        ↓
+System Design & Architecture
+        ↓
+Testing & Security
+        ↓
+Docker & Cloud
+        ↓
+AI Application Engineering
+        ↓
+Production AI Systems
+```
 
-Here are some ideas to get you started:
+I'm particularly interested in understanding how reliable, scalable software systems are designed and how AI can be integrated into them effectively.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Career Direction
+
+I'm working toward becoming a **Software Engineer with a strong backend foundation and a specialization in AI-powered applications**.
+
+I'm currently open to:
+
+* Software Engineering 
+* Backend Engineering 
+* Full-Stack Development 
+
+I'm interested in working on products where I can solve real engineering problems, learn from experienced developers, and continuously improve my technical skills.
+
+---
+
+## 🤝 Let's Connect
+
+* 💼 LinkedIn: https://www.linkedin.com/in/abdul-halim-khan-h5001
+* 🌐 Portfolio: https://nahinportfolio.vercel.app
+* 📧 Email: nahinkahn77@gmail.com
+
+---
+
+⭐️ *Building, learning, and improving one system at a time.*
